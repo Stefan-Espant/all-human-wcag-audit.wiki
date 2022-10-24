@@ -20,6 +20,8 @@ Labels zorgen ervoor dat formulieropties juist worden aangekondigd door hulptech
 
 
 ## Contrast
+Contrast is een cruciaal onderdeel voor de toegankelijkheid van webpagina's. Om het voor iedereen goed te laten weergeven, moet het contrast tussen twee elementen groot genoeg zijn om op te vallen. Bij de website van Gaiazoo ontbreekt die contrast kloof en word dat in Lighthouse aangegeven.<br>
+<img width="240" alt="Schermafbeelding 2022-10-24 om 14 14 31" src="https://user-images.githubusercontent.com/89298385/197523474-76fb2438-3cdb-4de6-9ed3-35e0cc4c9aa0.png">
 
 
 ## Internationalisering & Lokalisatie
