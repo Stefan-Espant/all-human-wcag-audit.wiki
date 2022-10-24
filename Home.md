@@ -19,7 +19,7 @@ De eerste bug was het feit dat alle social media buttons geen alternatieve tekst
 ## Internationalisering & Lokalisatie
 
 
-## Link 
+## Bron 
 [2022_10_24-lighthouse-rapport-gaiazoo.pdf](https://github.com/Stefan-Espant/all-human-wcag-audit/files/9851080/2022_10_24-lighthouse-rapport-gaiazoo.pdf)
 
 
