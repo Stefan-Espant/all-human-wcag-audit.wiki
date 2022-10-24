@@ -7,7 +7,9 @@ Dit zijn de drie grootste fouten:<br>
 <img width="1440" alt="Schermafbeelding 2022-10-24 om 10 45 22" src="https://user-images.githubusercontent.com/89298385/197499393-6f753f10-bdb0-4c18-bc40-bcc0825ca81f.png">
 <br><br>
 
-## Namen & labels
+## Foutmeldingen
+
+### Namen & labels
 Nadat ik de website had geanalyseerd, onderzocht ik de foutmeldingen.<br>
 De eerste bug was het feit dat alle social media buttons geen alternatieve tekst hebben. Ook bevat de website in de HTML code geen semantiek. Een vrij essentieel onderdeel binnen het frontend development van nu.
 <br><br>
@@ -19,14 +21,18 @@ Labels zorgen ervoor dat formulieropties juist worden aangekondigd door hulptech
 <img width="240" alt="Schermafbeelding 2022-10-24 om 13 34 21" src="https://user-images.githubusercontent.com/89298385/197517050-100d19fc-a457-4676-8d76-1156d808f02b.png">
 
 
-## Contrast
+### Contrast
 Contrast is een cruciaal onderdeel voor de toegankelijkheid van webpagina's. Om het voor iedereen goed te laten weergeven, moet het contrast tussen twee elementen groot genoeg zijn om op te vallen. Bij de website van Gaiazoo ontbreekt die contrast kloof en word dat in Lighthouse aangegeven.<br>
 <img width="240" alt="Schermafbeelding 2022-10-24 om 14 14 31" src="https://user-images.githubusercontent.com/89298385/197523474-76fb2438-3cdb-4de6-9ed3-35e0cc4c9aa0.png">
 
 
-## Internationalisering & Lokalisatie
+### Internationalisering & Lokalisatie
 Voor een website als Gaiazoo op de grens met Duitsland en met het bezit van vier sitemaps in het Engels, Duits en Frans zou men denken dat de HTML en de taal daarop staat ingesteld. Niets is minder waar. De html bevat geen `lang` waardoor de website niet gelokaliseerd kan worden.<br>
 <img width="240" alt="Schermafbeelding 2022-10-24 om 14 12 54" src="https://user-images.githubusercontent.com/89298385/197522862-217433b2-69b8-4018-9547-aa712d4e8169.png">
+
+## Besturing
+Om door de website heen te bewegen besloot ik door middel van mijn toetsenbord de tab knop te gebruiken.
+
 
 ## Bron 
 [2022_10_24-lighthouse-rapport-gaiazoo.pdf](https://github.com/Stefan-Espant/all-human-wcag-audit/files/9851080/2022_10_24-lighthouse-rapport-gaiazoo.pdf)
