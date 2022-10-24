@@ -13,13 +13,17 @@ De eerste bug was het feit dat alle social media buttons geen alternatieve tekst
 <br><br>
 <img width="120" alt="Schermafbeelding 2022-10-24 om 12 30 20" src="https://user-images.githubusercontent.com/89298385/197507142-8969702c-eb3f-4f95-9746-f8cdfe1d951f.png">
 <img width="540" alt="Schermafbeelding 2022-10-24 om 13 24 19" src="https://user-images.githubusercontent.com/89298385/197515133-b44d3508-9200-48ea-bc31-2152bc8b43dd.png">
+<br><br>
+Ook gaf Lighthouse aan dat de formulierelementen geen bijbehorende labels hebben.
+Labels zorgen ervoor dat formulieropties juist worden aangekondigd door hulptechnologieën, zoals schermlezers. Aldus Lighthouse.<br>
+<img width="240" alt="Schermafbeelding 2022-10-24 om 13 34 21" src="https://user-images.githubusercontent.com/89298385/197517050-100d19fc-a457-4676-8d76-1156d808f02b.png">
 
 
 ## Contrast
 
 
 ## Internationalisering & Lokalisatie
-
+Voor een website als Gaiazoo op de grens met Duitsland en met het bezit van vier sitemaps in het engels, duits en frans zou je denn
 
 ## Bron 
 [2022_10_24-lighthouse-rapport-gaiazoo.pdf](https://github.com/Stefan-Espant/all-human-wcag-audit/files/9851080/2022_10_24-lighthouse-rapport-gaiazoo.pdf)
