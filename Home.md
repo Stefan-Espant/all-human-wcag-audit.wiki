@@ -24,6 +24,7 @@ Labels zorgen ervoor dat formulieropties juist worden aangekondigd door hulptech
 
 ## Internationalisering & Lokalisatie
 Voor een website als Gaiazoo op de grens met Duitsland en met het bezit van vier sitemaps in het Engels, Duits en Frans zou men denken dat de HTML en de taal daarop staat ingesteld. Niets is minder waar. De html bevat geen `lang` waardoor de website niet gelokaliseerd kan worden.
+<img width="240" alt="Schermafbeelding 2022-10-24 om 14 12 54" src="https://user-images.githubusercontent.com/89298385/197522862-217433b2-69b8-4018-9547-aa712d4e8169.png">
 
 ## Bron 
 [2022_10_24-lighthouse-rapport-gaiazoo.pdf](https://github.com/Stefan-Espant/all-human-wcag-audit/files/9851080/2022_10_24-lighthouse-rapport-gaiazoo.pdf)
