@@ -12,6 +12,8 @@ Nadat ik de website had geanalyseerd, onderzocht ik de foutmeldingen.<br>
 De eerste bug was het feit dat alle social media buttons geen alternatieve tekst hebben. Ook bevat de website in de HTML code geen semantiek. Een vrij essentieel onderdeel binnen het frontend development van nu.
 <br><br>
 <img width="120" alt="Schermafbeelding 2022-10-24 om 12 30 20" src="https://user-images.githubusercontent.com/89298385/197507142-8969702c-eb3f-4f95-9746-f8cdfe1d951f.png">
+<img width="540" alt="Schermafbeelding 2022-10-24 om 13 24 19" src="https://user-images.githubusercontent.com/89298385/197515133-b44d3508-9200-48ea-bc31-2152bc8b43dd.png">
+
 
 ## Contrast
 
