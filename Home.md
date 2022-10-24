@@ -1,6 +1,12 @@
 # WCAG analyse van Gaiazoo Kerkrade
 > 24 oktober 2022
 
-Voor het thema toegankelijk gingen we aan de slag met de vinden van slecht scorende websites. Na het zoeken van tientallen websites met een score tussen de 65 & 100% vond ik de website van Gaiazoo in Kerkrade. Met een score van 54% was dit de laagste van het rijtje. 
+Voor het thema toegankelijk gingen we aan de slag met de vinden van slecht scorende websites. Na het zoeken van tientallen websites met een score tussen de 65 & 100% vond ik de website van Gaiazoo in Kerkrade. Met een score van 54% was dit de laagste van het rijtje.<br>
+Dit zijn de vier grootste fouten:<br>
 
 <img width="1440" alt="Schermafbeelding 2022-10-24 om 10 45 22" src="https://user-images.githubusercontent.com/89298385/197499393-6f753f10-bdb0-4c18-bc40-bcc0825ca81f.png">
+<br><br>
+Nadat ik de website had geanalyseerd, onderzocht ik de foutmeldingen.<br>
+De eerste bug was het feit dat alle social media buttons geen alternatieve tekst hebben. 
+<br><br>
+<img width="120" alt="Schermafbeelding 2022-10-24 om 12 30 20" src="https://user-images.githubusercontent.com/89298385/197507142-8969702c-eb3f-4f95-9746-f8cdfe1d951f.png">
