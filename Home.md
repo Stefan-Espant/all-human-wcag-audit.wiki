@@ -34,11 +34,8 @@ Voor een website als Gaiazoo op de grens met Duitsland en met het bezit van vier
 Om door de website heen te bewegen besloot ik door middel van mijn toetsenbord de tab knop te gebruiken.
 Midden op de pagina staan drie hoofdcatergorieën om te navigeren. Wanneer ik doormiddel van tab bewoog was ik op een gegeven moment mijn cursor kwijt. Het bleek dat die in een dropdown menu verstopt zat. 
 <br>
+<img width="960" alt="Schermafbeelding 2022-10-26 om 10 25 09" src="https://user-images.githubusercontent.com/89298385/197975271-91640a3a-81f8-4eae-be5c-4f16a3fc34a8.png"><br>
 <img width="960" alt="Schermafbeelding 2022-10-26 om 10 25 26" src="https://user-images.githubusercontent.com/89298385/197975290-02f41c7c-d315-4f31-a643-09cc5b50d160.png">
-<br>
-<img width="960" alt="Schermafbeelding 2022-10-26 om 10 25 09" src="https://user-images.githubusercontent.com/89298385/197975271-91640a3a-81f8-4eae-be5c-4f16a3fc34a8.png">
-
-
 
 ## Bron 
 [2022_10_24-lighthouse-rapport-gaiazoo.pdf](https://github.com/Stefan-Espant/all-human-wcag-audit/files/9851080/2022_10_24-lighthouse-rapport-gaiazoo.pdf)
