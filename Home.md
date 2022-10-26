@@ -32,6 +32,7 @@ Voor een website als Gaiazoo op de grens met Duitsland en met het bezit van vier
 
 ## Besturing
 Om door de website heen te bewegen besloot ik door middel van mijn toetsenbord de tab knop te gebruiken.
+Midden op de pagina staan drie hoofdcatergorieën om te navigeren. Wanneer ik doormiddel van tab bewoog was ik op een gegeven moment mijn cursor kwijt. Het bleek dat die in een dropdown menu verstopt zat. 
 
 
 ## Bron 
