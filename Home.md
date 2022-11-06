@@ -4,6 +4,9 @@
 Voor het thema toegankelijk gingen we aan de slag met de vinden van slecht scorende websites. Na het zoeken van tientallen websites met een score tussen de 65 & 100% vond ik de website van Gaiazoo in Kerkrade. Met een score van 54% was dit de laagste van het rijtje.<br>
 Dit zijn de drie grootste fouten:<br>
 
+<img width="1440" alt="Schermafbeelding 2022-10-24 om 12 08 29" src="https://user-images.githubusercontent.com/89298385/200198495-03ed8e8b-6a37-4a05-8e6c-07961f8b4804.png"><br>
+Alle favicons met tabbladen van alle 30 webistes die ik onderzocht op toegankelijkheid.<br><br>
+
 <img width="1440" alt="Schermafbeelding 2022-10-24 om 10 45 22" src="https://user-images.githubusercontent.com/89298385/197499393-6f753f10-bdb0-4c18-bc40-bcc0825ca81f.png">
 <br><br>
 
